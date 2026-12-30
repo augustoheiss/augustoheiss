@@ -34,6 +34,37 @@ Atualmente atuo no ecossistema global da **IBM** (*Hybrid Cloud & Enterprise AI 
 
 ---
 
+### 📊 Telemetria Global de Engenharia & Estatísticas (Públicos + Privados)
+
+<div align="center">
+
+<a href="https://github.com/augustoheiss/github-stats">
+  <img src="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg#gh-dark-mode-only" alt="GitHub Stats Overview" width="49%" />
+  <img src="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg#gh-dark-mode-only" alt="GitHub Stats Languages" width="49%" />
+  <img src="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg#gh-light-mode-only" alt="GitHub Stats Overview" width="49%" />
+  <img src="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg#gh-light-mode-only" alt="GitHub Stats Languages" width="49%" />
+</a>
+
+<br /><br />
+
+<img src="./metrics.lines.svg" alt="Visão Geral, Total de Linhas de Código e Histórico" width="100%" />
+
+<br /><br />
+
+<img src="./metrics.isocalendar.svg" alt="Calendário Isométrico 3D e Histórico de Commits" width="100%" />
+
+<br /><br />
+
+<img src="./metrics.languages.svg" alt="Linguagens Mais Usadas e Follow-up de Issues e Pull Requests" width="100%" />
+
+<br />
+
+<sub>⚡ Telemetria consolidada atualizada diariamente via GitHub Actions (<a href="https://github.com/augustoheiss/github-stats"><code>github-stats</code></a> + <a href="https://github.com/augustoheiss/metrics"><code>metrics</code></a>) — inclui repositórios públicos e privados.</sub>
+
+</div>
+
+---
+
 ### 🏛️ Ecossistema de Engenharia & Projetos
 
 #### 1. 🌐 Projeto Signature: Sekundo & Inteligência Territorial ("O App Que Se Constrói Sozinho")
