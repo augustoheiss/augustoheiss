@@ -39,10 +39,16 @@ Atualmente atuo no ecossistema global da **IBM** (*Hybrid Cloud & Enterprise AI 
 <div align="center">
 
 <a href="https://github.com/augustoheiss/github-stats">
-  <img src="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg#gh-dark-mode-only" alt="GitHub Stats Overview" width="49%" />
-  <img src="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg#gh-dark-mode-only" alt="GitHub Stats Languages" width="49%" />
-  <img src="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg#gh-light-mode-only" alt="GitHub Stats Overview" width="49%" />
-  <img src="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg#gh-light-mode-only" alt="GitHub Stats Languages" width="49%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg#gh-dark-mode-only" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg#gh-light-mode-only" />
+    <img alt="GitHub Stats Overview" src="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg#gh-light-mode-only" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg#gh-dark-mode-only" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg#gh-light-mode-only" />
+    <img alt="GitHub Stats Languages" src="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg#gh-light-mode-only" width="49%" />
+  </picture>
 </a>
 
 <br /><br />
