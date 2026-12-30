@@ -1,0 +1,30 @@
+name: GitHub Metrics (Lines of Code)
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate lines of code metrics
+        uses: lowlighter/metrics@latest
+        # Usa a imagem pre-compilada oficial para execucao rapida.
+        # Se quiser usar o seu fork customizado, troque para: augustoheiss/metrics@master
+        with:
+          filename: metrics.lines.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: header, activity, community, repositories, metadata
+          repositories: 100
+          repositories_affiliations: owner, collaborator, organization_member
+          config_timezone: America/Sao_Paulo
+          config_display: large
+          plugin_lines: yes
+          plugin_lines_sections: base, repositories, history
+          plugin_lines_repositories_limit: 8
+          plugin_lines_history_limit: 0
+          plugin_lines_delay: 30
