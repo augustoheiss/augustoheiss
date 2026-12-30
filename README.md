@@ -40,14 +40,14 @@ Atualmente atuo no ecossistema global da **IBM** (*Hybrid Cloud & Enterprise AI 
 
 <a href="https://github.com/augustoheiss/github-stats">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg#gh-dark-mode-only" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg#gh-light-mode-only" />
-    <img alt="GitHub Stats Overview" src="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg#gh-light-mode-only" width="49%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg?v=2#gh-dark-mode-only" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg?v=2#gh-light-mode-only" />
+    <img alt="GitHub Stats Overview" src="https://github.com/augustoheiss/github-stats/blob/generated/overview.svg?v=2#gh-light-mode-only" width="49%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg#gh-dark-mode-only" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg#gh-light-mode-only" />
-    <img alt="GitHub Stats Languages" src="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg#gh-light-mode-only" width="49%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg?v=2#gh-dark-mode-only" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg?v=2#gh-light-mode-only" />
+    <img alt="GitHub Stats Languages" src="https://github.com/augustoheiss/github-stats/blob/generated/languages.svg?v=2#gh-light-mode-only" width="49%" />
   </picture>
 </a>
 
