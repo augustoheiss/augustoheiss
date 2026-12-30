@@ -27,6 +27,9 @@ jobs:
           plugin_lines_repositories_limit: 8
           plugin_lines_history_limit: 0
           plugin_lines_delay: 30
+          plugin_lines_skipped: |
+            augustoheiss/peritojony
+            augustoheiss/professor-javier-chopek
 
       - name: 2. Isometric Calendar (Full Year) & Full Commit History
         uses: lowlighter/metrics@latest
